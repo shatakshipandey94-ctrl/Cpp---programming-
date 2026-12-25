@@ -237,7 +237,168 @@ int main()
     case 'u' : cout << "vowel" << endl; break; //if break is not applied then "fall through" happend i.e. next line is continued rerespective of the conditions.
     default : cout << "consonant" ;
   }
- 
+
+  // sum of 'n' natural number
+    int n;
+    int sum = 0;
+    cin >> n;
+    for (int i=1; i<=n; i++){
+     sum += i; 
+    }
+    cout << sum << endl;
+
+   //Sum of Even and Odd Numbers in a Range
+   int start, end; 
+     cin >> start >> end;
+     int even_sum=0, odd_sum=0;
+     for(int i = start; i <= end; i++ ) {
+          if( i % 2 == 0) {
+               even_sum += i;
+          } else{
+               odd_sum += i;
+          }
+     }
+     cout << "Even Sum: "<< even_sum << endl;
+     cout << "Odd Sum: " << odd_sum << endl;
+
+   //Factorial of a number
+     int n ;
+     long long fact = 1;
+     cin >> n;
+     for(int i = 1; i <= n; i++){
+          fact = fact * i;
+     }
+     cout << fact << endl;
+
+   //Sum of All Factors of a Number
+   int n, sum = 0;
+     cin >> n;
+     for(int i = 1; i <= n; i++){
+          if( n % i == 0){
+               sum = sum + i;
+          }
+     }
+     cout << "Sum: " << sum << endl;
+
+   //Check whether a number is prime
+   int n, count = 0 ;
+     cin >> n;
+     for (int i = 1; i <= n; i++){
+          if(n % i == 0){
+               count++;
+          }
+     }
+ cout << ((count == 2)? "Prime" : "Not Prime") << endl;
+
+   //Fibonacci Series
+    int n, first = 0, second = 1;
+    cin >> n;
+    for(int i = 1; i <= n; i++){
+     cout << first << " " ;
+     int next = first + second;
+     //next
+     first = second;
+     second = next;
+    } 
+
+   //Count total digits in a number
+     int c = 0 ;
+     int n;
+     cin >> n;
+     if(n == 0){
+          c = 1;
+     } else{
+     while(n > 0){
+          c++;
+     n = n / 10;
+     }
+     }
+     cout << c << endl;
+
+   //Reverse a number
+   int rev = 0;
+      int n;
+      cin >> n;
+      while (n > 0){
+          int lastdigit = n % 10;
+          rev = (rev * 10) + lastdigit;
+          n = n/10; // to remove last digit.
+      }
+      cout << rev << endl;
+
+   //Palindrome number check
+   int n;
+      cin >> n;
+     int copy = n;
+     int rev = 0;
+     while (n > 0){
+          int lastdigit = n % 10;
+          rev = (rev * 10) + lastdigit;
+          n = n / 10;
+     }
+     cout << ((copy == rev)? "Palindrome" : "Not Palindrome") << endl;
+
+   //Check if a Number is Automorphic or Not
+   int n;
+    cin >> n;
+    int sq = n*n;
+    int automorphic = 1;
+    while(n > 0){
+     if(n % 10 != sq % 10){
+          automorphic = 0;
+          break;
+     }
+     n = n/10;
+     sq = sq/10;
+    }
+    cout << ((automorphic == 1)? "Automorphic" : "Not Automorphic") << endl;
+
+   //Strong number check
+    int n;
+     cin >> n;
+
+     if(n <= 0){
+          cout << "Not a Strong Number" << endl;
+          return 0;
+     }
+     int copy = n;
+     int sum = 0;
+     while (n > 0){
+          int lastdigit = n % 10;
+          int fact = 1;
+          for(int i = 1; i <= lastdigit; i++){
+              fact = fact * i;
+          }
+          sum = sum + fact;
+          n = n/10;       
+     }
+
+    cout << ((sum == copy)? "Strong Number" : "Not a Strong Number") << endl;
+
+   //Armstrong number check
+   int n, sum = 0;
+ cin >> n;
+ int copy = n;
+    int count = 0;
+    while(n>0){
+        count++;
+        n/=10;
+    }
+    n = copy;
+    while(n > 0){
+       int lastD = n%10;
+       //digit rase to the power c
+       int pow = 1;
+       for(int i=1; i<=count; i++){
+        pow *= lastD;
+    }
+    sum += pow;
+     n = n/10;
+    }
+    n = copy;
+ cout << ((sum == copy)? "Armstrong Number" : "Not an Armstrong Number") << endl;
+
+   
     return 0; 
 }
    
