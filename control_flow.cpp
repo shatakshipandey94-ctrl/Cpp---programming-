@@ -398,6 +398,161 @@ int main()
     n = copy;
  cout << ((sum == copy)? "Armstrong Number" : "Not an Armstrong Number") << endl;
 
+
+   //*************************************************** PATTERN PROGRAMMING {NESTED LOOP} *****************************************************
+
+   // outer loop - row 
+for(int i = 0; i <= 10; i++){
+// inner loop - column 
+  for(int j = 0; j <= 2*5; j++){
+    cout << "* "  ;
+  }
+  cout << endl;
+}
+// check the required number of rows and columns i & j
+// right triangle pattern in numbers
+for(int i = 1; i <= 5; i++){
+  for(int j = 1; j <= i; j++){
+    cout << j << " ";
+  }
+  cout << endl;
+}
+
+   // right angle pattern in letters
+for(int i = 1; i <= 5; i++){
+  for(int j = 1; j <= i; j++){
+    cout << char(64 + j) << " "; // using ASCII values to print letters i.e A=65, B=66, C=67, D=68, E=69
+  }
+  cout << endl;
+}
+
+// inverted right triangle pattern in numbers
+for(int i = 5; i >= 1; i--){
+  for(int j = 1; j <= i; j++){
+    cout << j << " ";
+  }
+  cout << endl;
+}
+
+// mirror right triangle pattern 
+int n = 10;
+
+for(int i = 1; i <= n; i++){  
+  for(int j = 1; j <= (n-i); j++){  //space pattern
+    cout << "0 "; //double space for right angle triaangle pattern 
+  }
+for(int j = 1; j <= i; j++){
+    cout << "* ";
+}  
+ cout << endl;
+}
+
+// triangle pattern 
+ for(int i = 1; i <= n; i++){
+  for(int j = 1; j <= (n-i); j++){
+    cout << " ";  
+  }
+  for(int j = 1; j <= i; j++){
+    cout << "* "; 
+  }
+  cout << endl;
+ } 
+
+ // V - shaped star pattern
+ int n = 6;
+ for(int i = 1; i <= n; i++){
+  for(int j = 1; j <= 2*n; j++){
+    if(i == j || i + j == 2*n){
+      cout << "*";
+    }else{
+      cout << " ";
+    }
+  }
+  cout << endl;
+ }
+
+ // X - shaped star pattern
+ for(int i = 1; i <= n; i++){ //no. of row = n
+  for(int j = 1; j <= n; j++){ //no. of column = n, run it n times
+    if(i == j || i + j == n + 1){
+      cout << "*";
+    }else{
+      cout << " ";
+    }
+  }
+  cout << endl;
+ }
+
+ // right pascal tiangle pattern
+ int n = 6;
+ //upper half
+ for(int i = 1; i <= n; i++){
+  for(int j = 1; j <= i; j++){
+    cout << "* ";
+  }
+  cout << endl;
+   }
+ //lower half 
+ for(int i = n-1; i >= 1; i--){
+  for(int j = 1; j <= i; j++){
+    cout << "* ";
+  }
+  cout << endl;
+   }
+
+   //triangle pattern  0, 1
+   for(int i = 1; i <= n; i++){
+    for(int j = 1; j <= i; j++){
+      if((i+j) % 2 == 0){
+        cout << "1 ";
+      }else{
+        cout << "0 ";
+      }
+    }
+    cout << endl;
+   }
+
+   // dimond pattern
+   for(int i = 1; i <= n; i++){  //triangle pattern
+    for(int j = 1; j <= n-i; j++){
+      cout << " ";
+    }
+    for(int j = 1; j <= i; j++){
+      cout << "* ";
+    }
+    cout << endl;
+   }
+   
+   for(int i = n-1; i >= 1; i--){  //inverted triangle pattern
+    for(int j = 1; j <= n-i; j++){
+      cout << " ";
+    }
+    for(int j = 1; j <= i; j++){
+      cout << "* ";
+    }
+    cout << endl;
+   } 
+
+   // hollow square pattern
+   int n = 5;
+   for(int i = 1; i <= n; i++){
+    for(int j = 1; j <= n; j++){
+      if(i == 1 || j == 1 || i == n || j == n){
+        cout << "* ";
+      }else{
+        cout << "  "; //double space for hollow square pattern
+      }
+    }
+    cout << endl;
+   }
+
+   // table for any number
+   int n;
+     cout << "enter the number for table: ";
+     cin >> n;
+     for(int i = 1; i <= 10; i++){
+          cout << n << " x " << i << " = " << n*i << endl;
+     }
    
     return 0; 
 }
