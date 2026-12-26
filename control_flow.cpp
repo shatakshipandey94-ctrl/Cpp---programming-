@@ -553,6 +553,44 @@ for(int j = 1; j <= i; j++){
      for(int i = 1; i <= 10; i++){
           cout << n << " x " << i << " = " << n*i << endl;
      }
+
+   // Hollow Right-Angle Triangle
+   int n;
+     cin >> n;
+     for (int i = 1; i <= n; i++){
+          for(int j = 1; j <= n; j++){
+               if(j==1|| i==n || i==j){
+                    cout << "* ";
+               }else{
+                    cout << "  ";
+               } 
+          }
+          cout << endl;
+     }
+
+   //Plus Star Pattern
+    int n;
+    cin >> n;
+    for(int i = 1; i <= n; i++){
+     for(int  j = 1; j <= n; j++){
+          if(i== (n/2)+1 || j == (n/2)+1 ){
+               cout << "* ";
+          }else{
+               cout << "  ";
+          }
+     }
+     cout << endl;
+    }
+
+    // Floyd's triangle pattern
+ int n;
+ int no = 1;
+   cin >> n;
+    for(int i = 1; i <= n; i++){
+       for(int j = 1; j <= i; j++){
+          cout << no++ << " ";   
+        }
+    cout << endl;
    
     return 0; 
 }
