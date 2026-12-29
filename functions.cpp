@@ -42,3 +42,38 @@ int main() {
     }
     return fact;
   }
+/*                                     call by value function                                  */
+// step 1: function decelaration or prototype
+void change(int);
+
+void swap(int, int);
+
+
+
+int main() {
+  int n = 5;
+  cout << "before calling: "<< n << endl;
+  change(n);// copy of n is passed to the function, original value remain same 
+  cout << "after calling: "<< n << endl;
+
+  int num1 = 10, num2 = 20;
+  cout << "before swapping:\n num1 = " << num1 << ", num2 = " << num2 << endl;
+  swap(num1, num2); // copy of num1 and num2 is passed 
+  cout << "after calling:\n num1 = " << num1 << ", num2 = " << num2 << endl;
+  return 0;
+  }
+
+ // step 2: function implimentation, defination
+ // SYTAX --- returnType functionName(parameter) [parameter ~ value you will accept from the user]
+ void change(int num){
+  num = 100;
+  cout << "inside function: " << num << endl;
+ }
+
+ void swap(int a, int b){
+  int temp = a;
+  a = b;
+  b = temp;
+  cout << "inside swap function:\n a = " << a << ", b = " << b << endl;
+ }
+
