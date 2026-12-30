@@ -3,7 +3,7 @@ using namespace std;
 
 int main() {
     // ------------------------- ARRAY------------------------------
-    int arr[5];
+    int arr[5]; //array declaration 
     arr[0] = 10;//number in[ ] is the index number of the array
     arr[1] = 20;
     arr[2] = 30;
