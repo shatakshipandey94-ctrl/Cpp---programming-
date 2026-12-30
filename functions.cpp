@@ -77,3 +77,59 @@ int main() {
   cout << "inside swap function:\n a = " << a << ", b = " << b << endl;
  }
 
+//Print Greeting Message
+class Solution {
+public:
+    string generateGreeting(string name) {
+      string gre = "Hello, " + name + "!";
+        return gre;
+    }
+};
+
+int main() {
+    string name;
+    if (cin >> name) {
+        Solution sol;
+        cout << sol.generateGreeting(name) << endl;
+    }
+
+   //Power Function with Default Exponent
+   class Solution {
+public:
+    long long calculatePower(int base, int exp = 2) {
+        if(exp == 0){
+            return 1; 
+        }else{
+            long long ans = 1;
+            for(int i = 1; i <= exp; i++){
+                ans *= base;
+            }
+            return ans;
+        }
+    }
+};
+
+int main() {
+    int mode;
+    if (cin >> mode) {
+        Solution sol;
+        if (mode == 1) {
+            int base;
+            cin >> base;
+            cout << sol.calculatePower(base) << endl;
+        } else {
+            int base, exp;
+            cin >> base >> exp;
+            cout << sol.calculatePower(base, exp) << endl;
+        }
+    }
+
+   //Check Even or Odd
+    bool isEven(int n){
+        
+        if(n % 2 == 0){
+            return true;
+        }else{
+            return false;
+        }
+    }
