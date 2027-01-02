@@ -116,7 +116,16 @@ int main() {
     for(int i = 0; i < size; i++){
       cout << arr[i] << " ";
 
-        
+        //left rotate an array by one element 
+    int arr[5] = {1, 6, 8, 6, 3};
+    int temp = arr[0];
+    for(int i = 0; i < 5; i++){// left shift the array by one element
+      arr[i] = arr[i+1];
+    }
+    arr[4] = temp;//store 1st element in the last index (since last index has the same value i.e 3 it self)
+    for(int i = 0;  i < 5; i++){
+      cout << arr[i] << " ";
+    }
 
     return 0;
 }
